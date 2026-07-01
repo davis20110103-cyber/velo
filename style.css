@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.h1 {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.h1 h1 {
+    margin-bottom: 10px;
+}
+
+.velo {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.fix,
+.mtb {
+    width: 500px;
+    max-width: 100%;
+    border: 3px solid gray;
+    border-radius: 10px;
+    background: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.fiks,
+.imgMtb {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.btnFix,
+.btnMtb {
+    width: 120px;
+    height: 45px;
+    background: black;
+    border: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.btnFix a,
+.btnMtb a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    line-height: 45px;
+    font-size: 18px;
+}
+
+p {
+    font-size: 24px;
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 20px;
+}
+
+
+.fixer,
+.mtber {
+    display: grid;
+    gap: 20px;
+    padding: 20px;
+}
+
+.fixer img,
+.mtber img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+body h1 {
+    text-align: center;
+    margin: 20px;
+}
+
+body .btnMtb {
+    display: block;
+    margin: 20px auto;
+}
+
+@media (max-width: 768px) {
+
+    .velo {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .fix,
+    .mtb {
+        width: 90%;
+    }
+
+    .fiks,
+    .imgMtb {
+        height: 300px;
+    }
+
+    p {
+        font-size: 20px;
+        padding: 20px;
+        height: auto;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .h1 h1 {
+        font-size: 32px;
+    }
+
+    .h1 p {
+        font-size: 18px;
+    }
+
+    .fiks,
+    .imgMtb {
+        height: 220px;
+    }
+
+    .btnFix,
+    .btnMtb {
+        width: 100%;
+    }
+
+    .fixer img,
+    .mtber img {
+        height: 220px;
+    }
+
+    p {
+        font-size: 16px;
+        padding: 15px;
+    }
+}
